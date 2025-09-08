@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Professional Summary & Projects</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #bbc0bb;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+    width: 95%;          /* take 95% of the body width */
+    max-width: none;     /* remove the 1000px cap */
+    margin: 20px auto;   /* center horizontally */
+    padding: 50px;       /* more space inside */
+    min-height: 90vh;    /* make it almost full viewport height */
+    background: #d8d1d6;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+        .summary {
+            margin-bottom: 40px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid #ef8e8e;
+        }
+
+        .summary h2 {
+            margin-top: 0;
+            color: #333;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 32px;
+            margin-top: 100px;* space between summary and cards */
+        }
+
+        .card {
+            background: #a89b9b;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+            padding: 30px;
+            flex: 1 1 300px;  /* base width for each card */
+            min-width: 280px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            font-size: 24px;
+            color: #bed0e2;
+        }
+
+        .card p {
+            font-size: 18px;
+            color: #d4acac;
+        }
+
+        @media (max-width: 900px) {
+            .cards {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="summary">
+            <h2>Professional Summary</h2>
+            <p>
+                Experienced Full Stack Developer with a strong background in designing, developing, and deploying scalable web applications. Skilled in modern frontend and backend technologies, with a passion for delivering high-quality solutions and collaborating in agile teams.
+            </p>
+        </div>
+
+        <div>
+            <h2><b>PROJECTS</b></h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Project Management Dashboard</h3>
+                    <p>
+                        Developed a responsive dashboard for tracking project progress, integrating real-time updates and analytics using React and Node.js.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>E-commerce Platform</h3>
+                    <p>
+                        Built a scalable e-commerce site with secure payment integration, product catalog, and user authentication using Angular and Express.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>Portfolio Website</h3>
+                    <p>
+                        Designed and deployed a personal portfolio website showcasing skills, experience, and projects, optimized for SEO and mobile devices.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <span style="display:block; text-align:center; margin:20px 0;">Vibe Coder</span>
+</body>
+</html>
